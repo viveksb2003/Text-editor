@@ -1,0 +1,18 @@
+# Executable
+text_editor
+
+# Object files
+*.o
+
+# Executables
+*.out
+*.exe
+
+# VS Code
+.vscode/
+
+# Linux temporary files
+*~
+
+# macOS
+.DS_Store
